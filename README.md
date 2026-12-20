@@ -1,3 +1,5 @@
+⚠️IMPORTANT : CLIQUEZ SUR 02_PUBLIC_TEMPLATE_V1.zip pour télécharger le lanceur . Il vous suffit de l'extraire et d'en faire un raccourcis en cliquant sur crée un raccourcis dans l'un des options dans le fichier . Plus tard , j'ajouterai un tuto sur ma chaine youtube .
+
 Narox LOaD
 
 Découvre Narox LOaD, un lanceur Fortnite personnalisé.
